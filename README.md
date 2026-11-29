@@ -129,7 +129,7 @@ SQL/
 ├── 12_SQL_Interview_Preparation/
 │
 ├── Datasets/
-├── Projects/
+├── SQL Prac/
 │
 └── Class Notes and Practice Files
 ```
