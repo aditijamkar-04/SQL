@@ -4,109 +4,132 @@
 ![Learning](https://img.shields.io/badge/Learning-Hands--On_Practice-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-In_Progress-orange?style=for-the-badge)
 
-**A structured repository documenting my SQL learning journey through practical queries, exercises, datasets, projects, and interview preparation.**
+**Learning SQL from fundamentals to advanced concepts through structured topics, practical queries, datasets, and hands-on exercises.**
 
-This repository contains my SQL practice work, organized topic-wise to build a strong foundation in database querying, data analysis, and problem-solving using Microsoft SQL Server.
+This repository contains my SQL learning journey, where I practice database concepts, write queries, explore different SQL operations, and gradually build a stronger understanding of working with relational databases.
+
+🔗 **GitHub Repository:** [SQL](https://github.com/aditijamkar-04/SQL)
 
 ---
 
-## 🎯 Repository Overview
+## 📌 Repository Overview
 
-SQL is an essential skill for working with databases and analyzing data. I created this repository to practice SQL concepts, improve my query-writing skills, and develop the ability to solve real-world data problems.
+SQL is an essential skill for working with databases, data analysis, data engineering, and software development.
 
-Rather than learning concepts only theoretically, I practice them using SQL queries, datasets, exercises, and project-based tasks.
+I created this repository to organize my SQL learning in a structured way instead of keeping concepts and practice queries scattered across different files.
 
-The repository follows a structured roadmap, progressing from fundamental SQL concepts to advanced queries and interview-oriented problem-solving.
+The repository covers SQL fundamentals, query writing, operators, functions, aggregations, joins, subqueries, CTEs, window functions, database design, transactions, and performance-related concepts.
+
+My goal is to understand not only how to write SQL queries, but also **why a particular query or operation is used, where it is useful, and how to apply it to real-world data problems.**
 
 ---
 
 ## 📚 Learning Roadmap
 
-The repository is organized into topic-wise folders to keep the learning process structured and easy to follow.
-
-| Folder | Learning Area |
+| Folder | Topics Covered |
 |---|---|
-| `01_SQL_Fundamentals` | SQL basics, database concepts, and fundamental queries |
-| `02_Data_Retrieval` | Retrieving data using SELECT and related operations |
-| `03_Filtering_Data` | Filtering records using conditions and operators |
-| `04_Sorting_and_Distinct` | Sorting results and retrieving unique values |
-| `05_Functions` | SQL built-in functions and data transformations |
-| `06_Aggregate_Functions` | Aggregating and summarizing data |
-| `07_Grouping_Data` | GROUP BY, HAVING, and grouped analysis |
-| `08_Joins` | Combining data from multiple tables |
-| `09_Subqueries_and_CTEs` | Nested queries and Common Table Expressions |
-| `10_Window_Functions` | Analytical queries and window-based calculations |
-| `11_SQL_Projects` | Applying SQL concepts to practical problems |
-| `12_SQL_Interview_Preparation` | Interview-oriented questions and query practice |
-
-*The roadmap is continuously updated as I learn and practice additional concepts.*
+| `01_SQL_Fundamentals` | Introduction to SQL, databases, tables, and foundational concepts |
+| `02_Basic_SQL_Queries` | SELECT, filtering, sorting, retrieving, and limiting records |
+| `03_Operators_and_Functions` | SQL operators, built-in functions, string, numeric, date, and conversion functions |
+| `04_Aggregation` | Aggregate functions, GROUP BY, and HAVING |
+| `05_SQL_Joins` | Combining data from multiple tables using different joins |
+| `06_Subqueries_and_CTEs` | Subqueries, Common Table Expressions, and query organization |
+| `07_Window_Functions` | Analytical functions, ranking, and calculations across rows |
+| `08_SQL_Commands` | SQL commands and data manipulation operations |
+| `09_Database_Objects` | Database objects and their use |
+| `10_Database_Design` | Database structure, relationships, and design concepts |
+| `11_Transactions_and_Performance` | Transactions, performance concepts, and query efficiency |
+| `Datasets` | Data used for learning, query writing, and practical exercises |
 
 ---
 
-## 🧠 Concepts Practiced
+## 🧠 Topics Practiced
 
 ### 🔹 SQL Fundamentals
-- SELECT
-- Column selection
-- Aliases
-- DISTINCT
-- TOP
-- Basic database concepts
+- Creating databases and tables
+- Inserting records
+- Retrieving data using SELECT
+- Filtering data using WHERE
+- Understanding table structures
 
-### 🔹 Filtering & Sorting
-- WHERE
-- AND, OR, NOT
+### 🔹 Operators and Functions
 - IN
 - BETWEEN
 - LIKE
-- IS NULL
+- IS NULL and related conditions
+- DISTINCT
 - ORDER BY
-- ASC and DESC
-
-### 🔹 SQL Functions
+- TOP
+- Column aliases
+- CASE statements
 - String functions
 - Numeric functions
-- Date and time functions
+- Date functions
 - Conversion functions
-- Conditional expressions
-- CASE statements
+- Special and built-in functions
 
-### 🔹 Aggregate Functions
-- COUNT()
-- SUM()
-- AVG()
-- MIN()
-- MAX()
-
-### 🔹 Grouping & Analysis
+### 🔹 Data Aggregation
+- COUNT
+- SUM
+- AVG
+- MIN
+- MAX
 - GROUP BY
 - HAVING
-- Group-level filtering
-- Data summarization
 
-### 🔹 Joins
-- INNER JOIN
-- LEFT JOIN
-- RIGHT JOIN
-- FULL OUTER JOIN
-- Joining multiple tables
+### 🔹 SQL Joins
+- Combining records from multiple tables
 - Understanding table relationships
+- Practicing join conditions
 
-### 🔹 Advanced SQL
+### 🔹 Advanced Query Concepts
 - Subqueries
-- Nested queries
 - CTEs
+- Analytical functions
 - Window functions
-- Ranking functions
-- Analytical queries
+- Ranking and row-based calculations
 
-### 🔹 Interview Preparation
-- Logical SQL problems
-- Data filtering challenges
-- Aggregation problems
-- Join-based questions
-- Query-writing exercises
-- Business-oriented SQL scenarios
+### 🔹 Database Concepts
+- SQL commands
+- Database objects
+- Database design
+- Transactions
+- Performance-related concepts
+
+---
+
+## 📝 Practical SQL Exercises
+
+The `SQL_Prac` folder contains hands-on SQL files where I practice concepts by writing queries and working with data.
+
+| File | Topics Practiced |
+|---|---|
+| `1. Create table, Insert, Where Clause.sql` | Table creation, inserting records, WHERE |
+| `2. In operator,Between, Like, .sql` | IN, BETWEEN, LIKE |
+| `3. is operation, Alias, Order by, Distinct, Top, .sql` | IS operations, aliases, sorting, DISTINCT, TOP |
+| `4. Case statement, DML, Sp_help.sql` | CASE, DML, table information |
+| `5. Build in function.sql` | Built-in functions |
+| `6. Numeric function, Build in func.sql` | Numeric and built-in functions |
+| `7. Date Function.sql` | Date-related operations and functions |
+| `8. Conversion function,sp_help,Sepcial Function.sql` | Conversion, SP_HELP, special functions |
+| `9. Analytcal function, CTE .sql` | Analytical functions and CTEs |
+| `10. Aggregation func(min,max,avg,sum,count,count(star)).sql` | Aggregate functions |
+| `11. Group_by_clause, Having Clause.sql` | GROUP BY and HAVING |
+| `12. Joins.sql` | SQL joins |
+
+These files help me revise concepts and practice writing queries independently.
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Category | Technology |
+|---|---|
+| Database | Microsoft SQL Server |
+| Query Language | SQL (T-SQL) |
+| Database Tool | SQL Server Management Studio (SSMS) |
+| Version Control | Git |
+| Repository Hosting | GitHub |
 
 ---
 
@@ -116,96 +139,115 @@ The repository is organized into topic-wise folders to keep the learning process
 SQL/
 │
 ├── 01_SQL_Fundamentals/
-├── 02_Data_Retrieval/
-├── 03_Filtering_Data/
-├── 04_Sorting_and_Distinct/
-├── 05_Functions/
-├── 06_Aggregate_Functions/
-├── 07_Grouping_Data/
-├── 08_Joins/
-├── 09_Subqueries_and_CTEs/
-├── 10_Window_Functions/
-├── 11_SQL_Projects/
-├── 12_SQL_Interview_Preparation/
+├── 02_Basic_SQL_Queries/
+├── 03_Operators_and_Functions/
+├── 04_Aggregation/
+├── 05_SQL_Joins/
+├── 06_Subqueries_and_CTEs/
+├── 07_Window_Functions/
+├── 08_SQL_Commands/
+├── 09_Database_Objects/
+├── 10_Database_Design/
+├── 11_Transactions_and_Performance/
 │
 ├── Datasets/
-├── SQL Prac/
 │
-└── Class Notes and Practice Files
+├── SQL_Prac/
+│   ├── 1. Create table, Insert, Where Clause.sql
+│   ├── 2. In operator,Between, Like, .sql
+│   ├── 3. is operation, Alias, Order by, Distinct, Top, .sql
+│   ├── 4. Case statement, DML, Sp_help.sql
+│   ├── 5. Build in function.sql
+│   ├── 6. Numeric function, Build in func.sql
+│   ├── 7. Date Function.sql
+│   ├── 8. Conversion function,sp_help,Sepcial Function.sql
+│   ├── 9. Analytcal function, CTE .sql
+│   ├── 10. Aggregation func(min,max,avg,sum,count,count(star)).sql
+│   ├── 11. Group_by_clause, Having Clause.sql
+│   └── 12. Joins.sql
+│
+└── README.md
 ```
 
-The repository includes practice files, learning notes, datasets, and project-related work. Existing class notes are maintained alongside my practical exercises.
+---
+
+## 🎯 Learning Objectives
+
+Through this repository, I am working toward:
+
+- Building a strong foundation in SQL.
+- Writing efficient and readable queries.
+- Understanding how relational databases work.
+- Retrieving, filtering, and manipulating data.
+- Analyzing datasets using SQL.
+- Working with multiple tables and relationships.
+- Applying aggregation and analytical functions.
+- Solving practical SQL problems.
+- Preparing for SQL interviews and Data Analyst roles.
+- Developing confidence in solving real-world database problems.
 
 ---
 
-## 💻 Practice Approach
+## 💻 How to Explore the Repository
 
-My approach to learning SQL is based on consistent hands-on practice.
+You can explore the folders topic by topic, or clone the repository to practice locally.
 
-- Learn a concept and understand why it is used.
-- Write SQL queries independently.
-- Practice multiple problems using the same concept.
-- Work with datasets instead of relying only on theoretical examples.
-- Combine multiple concepts to solve more complex problems.
-- Review mistakes and improve query logic.
-- Practice interview-style questions.
+### 1. Clone the repository
 
----
+```bash
+git clone https://github.com/aditijamkar-04/SQL.git
+```
 
-## 📊 Why SQL?
+### 2. Navigate to the repository
 
-SQL is widely used in:
+```bash
+cd SQL
+```
 
-- Data Analysis
-- Business Intelligence
-- Data Science
-- Data Engineering
-- Database Development
-- Reporting and Analytics
+### 3. Open the SQL files
 
-Developing strong SQL skills helps me work with structured data, extract meaningful insights, and solve data-related problems efficiently.
+Open the `.sql` files using SQL Server Management Studio or another SQL editor compatible with Microsoft SQL Server.
+
+Make sure SQL Server is available and configured before executing queries that require a database.
 
 ---
 
-## 🚀 Tools & Technologies
+## 📈 Learning Progress
 
-| Category | Technology |
-|---|---|
-| Database | Microsoft SQL Server |
-| Query Language | SQL / T-SQL |
-| Database Tool | SQL Server Management Studio (SSMS) |
-| Version Control | Git |
-| Repository Hosting | GitHub |
+This repository is continuously updated as I learn new concepts, solve exercises, and improve my SQL skills.
 
----
+- [x] SQL fundamentals and basic query practice
+- [x] Operators and functions practice
+- [x] Aggregation and GROUP BY
+- [x] SQL joins practice
+- [ ] Subqueries and CTEs practice
+- [ ] Window functions practice
+- [ ] Database design and advanced concepts
+- [ ] More real-world SQL exercises and projects
 
-## 📈 Learning Goals
-
-- Strengthen SQL fundamentals.
-- Improve query-writing speed and accuracy.
-- Understand joins and table relationships deeply.
-- Work confidently with aggregate and window functions.
-- Solve complex SQL problems independently.
-- Perform data analysis using SQL.
-- Prepare for SQL developer and data analyst interviews.
-- Apply SQL in real-world projects.
+*The checklist reflects my ongoing learning and practice progress and will be updated as I work through the roadmap.*
 
 ---
 
-## 🔄 Repository Status
+## 🚀 What's Next?
 
-This repository is actively updated as I progress through my SQL learning roadmap and practice new concepts.
-
-The goal is not only to learn SQL syntax, but also to improve logical thinking and develop the ability to solve practical database problems.
-
----
-
-## 👩‍💻 About Me
-
-I am an Artificial Intelligence and Data Science engineering student building my technical skills through consistent practice, projects, and hands-on learning.
-
-I am currently strengthening my foundation in SQL, Python, data analysis, and AI/ML to prepare for real-world technical opportunities.
+- Practice more interview-oriented SQL questions.
+- Work with larger datasets.
+- Strengthen subqueries, CTEs, and window functions.
+- Solve business-oriented data analysis problems.
+- Build SQL projects using real-world datasets.
+- Improve query readability and performance.
 
 ---
 
-⭐ **Thank you for visiting my SQL repository!**
+## 👩‍💻 About
+
+This repository is part of my continuous learning journey in Artificial Intelligence, Data Science, and Data Analytics.
+
+I am using hands-on SQL practice to strengthen my database knowledge and prepare for technical interviews and real-world data-related work.
+
+**Learning by writing queries, solving problems, and improving one concept at a time.**
+
+---
+
+⭐ If you find this repository useful, feel free to explore it!
