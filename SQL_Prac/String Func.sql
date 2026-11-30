@@ -1,6 +1,6 @@
 /* String Functions: CONCAT(), CONCAT_WS(), FORMAT()
 
-1. CONCAT(): combines two or more values into one string.
+1. CONCAT(): combines two or more values into one string
     Syntax: CONCAT(value1, value2, value3, ...)
     EX: SELECT CONCAT('Aditi', ' ', 'Jamkar') AS FullName;          --> Aditi Jamkar
     EX: SELECT CONCAT(EmployeeName, ' works in ', Department) AS EmployeeDetails  FROM Employees;        --> Rahul works in IT
